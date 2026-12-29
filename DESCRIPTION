@@ -2,7 +2,12 @@ Package: datarock
 Title: What the Package Does (One Line, Title Case)
 Version: 0.0.0.9000
 Authors@R: 
-    person("Mohammad", "Azemi", "mazemi@gmail.com", role = c("aut", "cre"))
+    person(
+        given = "Mohammad",
+        family = "Azemi",
+        email = "mazemi@gmail.com",
+        role = c("aut", "cre")
+    )
 Description: What the package does (one paragraph).
 License: `use_mit_license()`, `use_gpl3_license()` or friends to pick a
     license
