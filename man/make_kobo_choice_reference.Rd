@@ -4,7 +4,14 @@
 \alias{make_kobo_choice_reference}
 \title{Create a Kobo Choice Reference}
 \usage{
-make_kobo_choice_reference(kobo_path, language = "English")
+make_kobo_choice_reference(
+  kobo_path,
+  language = "English",
+  label_sep = " / ",
+  include_name = TRUE,
+  include_rank = FALSE,
+  output = c("wide", "long")
+)
 }
 \arguments{
 \item{kobo_path}{Path to the Kobo XLSForm Excel file.}

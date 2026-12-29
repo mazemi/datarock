@@ -15,5 +15,8 @@ Config/roxygen2/version: 8.1.2
 Encoding: UTF-8
 Roxygen: list(markdown = TRUE)
 Imports: 
+    dplyr,
     openxlsx,
-    stringr
+    readxl,
+    stringr,
+    tidyr
